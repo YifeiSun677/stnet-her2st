@@ -1,0 +1,10 @@
+*.tif
+*.jpg
+*.tsv.gz
+*.npz
+*.pt
+data/
+raw/
+patch/
+output/
+__pycache__/
